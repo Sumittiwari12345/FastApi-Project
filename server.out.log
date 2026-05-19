@@ -1,0 +1,7 @@
+2026-05-19 12:27:16,641 | WARNING | app.main | Redis unavailable; API will continue without caching: Timeout connecting to server
+INFO:     127.0.0.1:49695 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49697 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65369 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65369 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65369 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63107 - "GET /favicon.ico HTTP/1.1" 404 Not Found
